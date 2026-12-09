@@ -116,7 +116,7 @@ function getGame(code) {
             .toUpperCase()
     );
 }
-
+registerDevMenu(app, getGame);
 function getPlayingPlayers(game) {
     return game.players.filter(
         player => player.isPlaying !== false
